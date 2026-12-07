@@ -22,10 +22,4 @@ export const SITE_INFO = {
       height: 630,
     },
   },
-  favicons: {
-    ico: `${ASSETS_URL}/images/favicon.ico`,
-    light: `${ASSETS_URL}/images/favicon.svg`,
-    dark: `${ASSETS_URL}/images/favicon-dark.svg`,
-    apple: `${ASSETS_URL}/images/apple-touch-icon.png`,
-  },
 } as const;
