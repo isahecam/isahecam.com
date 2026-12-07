@@ -1,7 +1,7 @@
 "use client";
 import Autoplay from "embla-carousel-autoplay";
 import Image from "next/image";
-import { useRef } from "react";
+import { useState } from "react";
 
 import {
   Carousel,
@@ -17,15 +17,15 @@ interface Props {
 }
 
 export function ProjectGallery({ images }: Readonly<Props>) {
-  const plugin = useRef(Autoplay({ delay: 2000, stopOnInteraction: true }));
+  const [plugin] = useState(() => Autoplay({ delay: 2000, stopOnInteraction: true }));
 
   return (
     <Carousel
       opts={{ loop: true }}
-      plugins={[plugin.current]}
+      plugins={[plugin]}
       className="overflow-hidden rounded-lg lg:w-1/2"
-      onMouseEnter={plugin.current.stop}
-      onMouseLeave={plugin.current.reset}
+      onMouseEnter={plugin.stop}
+      onMouseLeave={plugin.reset}
     >
       <CarouselContent className="ml-0 sm:h-[302.8px]">
         {images.map((image) => (
