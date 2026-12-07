@@ -14,7 +14,7 @@ export const personJsonLd: Person = {
   name: SITE_INFO.displayName,
   alternateName: [SITE_INFO.username],
   identifier: SITE_INFO.username,
-  image: SITE_INFO.images.avatar,
+  image: `${SITE_INFO.url}${SITE_INFO.images.avatar.src}`,
   url: SITE_INFO.url,
   sameAs: SOCIAL_LINKS.map((socialLink) => socialLink.link),
 };

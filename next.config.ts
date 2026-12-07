@@ -14,10 +14,6 @@ const nextConfig: NextConfig = {
     remotePatterns: [
       {
         protocol: "https",
-        hostname: "assets.isahecam.dev",
-      },
-      {
-        protocol: "https",
         hostname: "cdn.sanity.io",
       },
     ],
