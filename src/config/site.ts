@@ -1,3 +1,5 @@
+import avatar from "@/assets/images/isahecam-avatar.webp";
+
 const ASSETS_URL = "https://assets.isahecam.dev";
 
 export const SITE_URL = "https://isahecam.dev";
@@ -13,7 +15,7 @@ export const SITE_INFO = {
     display: "Puebla, Mexico",
   },
   images: {
-    avatar: `${ASSETS_URL}/images/avatar.png`,
+    avatar,
     og: {
       url: `${ASSETS_URL}/images/og-image.jpg`,
       width: 1200,
