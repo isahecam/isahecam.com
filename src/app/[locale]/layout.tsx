@@ -83,14 +83,6 @@ export async function generateMetadata(): Promise<Metadata> {
       alternateLocale: routing.locales
         .filter((loc) => loc !== locale)
         .map((loc) => OG_LOCALES[loc]),
-      images: [
-        {
-          url: SITE_INFO.images.og.url,
-          width: SITE_INFO.images.og.width,
-          height: SITE_INFO.images.og.height,
-          alt: title,
-        },
-      ],
     },
     twitter: {
       card: "summary_large_image",
@@ -98,7 +90,6 @@ export async function generateMetadata(): Promise<Metadata> {
       description,
       site: `@${SITE_INFO.username}`,
       creator: `@${SITE_INFO.username}`,
-      images: SITE_INFO.images.og.url,
     },
   };
 }
