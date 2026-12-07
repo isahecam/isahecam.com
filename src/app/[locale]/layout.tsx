@@ -100,31 +100,6 @@ export async function generateMetadata(): Promise<Metadata> {
       creator: `@${SITE_INFO.username}`,
       images: SITE_INFO.images.og.url,
     },
-    icons: {
-      icon: [
-        {
-          url: SITE_INFO.favicons.ico,
-          sizes: "32x32",
-        },
-        {
-          url: SITE_INFO.favicons.light,
-          sizes: "any",
-          type: "image/svg+xml",
-          media: "(prefers-color-scheme: light)",
-        },
-        {
-          url: SITE_INFO.favicons.dark,
-          sizes: "any",
-          type: "image/svg+xml",
-          media: "(prefers-color-scheme: dark)",
-        },
-      ],
-      apple: {
-        url: SITE_INFO.favicons.apple,
-        type: "image/png",
-        sizes: "180x180",
-      },
-    },
   };
 }
 
