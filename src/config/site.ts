@@ -1,6 +1,6 @@
-const ASSETS_URL = "https://assets.isahecam.dev";
+import avatar from "@/assets/images/isahecam-avatar.webp";
 
-export const SITE_URL = "https://isahecam.dev";
+export const SITE_URL = "https://isahecam.com";
 
 export const SITE_INFO = {
   displayName: "Brandon Hernández",
@@ -13,17 +13,6 @@ export const SITE_INFO = {
     display: "Puebla, Mexico",
   },
   images: {
-    avatar: `${ASSETS_URL}/images/avatar.png`,
-    og: {
-      url: `${ASSETS_URL}/images/og-image.jpg`,
-      width: 1200,
-      height: 630,
-    },
-  },
-  favicons: {
-    ico: `${ASSETS_URL}/images/favicon.ico`,
-    light: `${ASSETS_URL}/images/favicon.svg`,
-    dark: `${ASSETS_URL}/images/favicon-dark.svg`,
-    apple: `${ASSETS_URL}/images/apple-touch-icon.png`,
+    avatar,
   },
 } as const;

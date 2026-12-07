@@ -9,12 +9,9 @@ const nextConfig: NextConfig = {
   reactCompiler: true,
   typedRoutes: true,
   cacheComponents: true,
+  partialPrefetching: true,
   images: {
     remotePatterns: [
-      {
-        protocol: "https",
-        hostname: "assets.isahecam.dev",
-      },
       {
         protocol: "https",
         hostname: "cdn.sanity.io",

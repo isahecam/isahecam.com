@@ -83,14 +83,6 @@ export async function generateMetadata(): Promise<Metadata> {
       alternateLocale: routing.locales
         .filter((loc) => loc !== locale)
         .map((loc) => OG_LOCALES[loc]),
-      images: [
-        {
-          url: SITE_INFO.images.og.url,
-          width: SITE_INFO.images.og.width,
-          height: SITE_INFO.images.og.height,
-          alt: title,
-        },
-      ],
     },
     twitter: {
       card: "summary_large_image",
@@ -98,32 +90,6 @@ export async function generateMetadata(): Promise<Metadata> {
       description,
       site: `@${SITE_INFO.username}`,
       creator: `@${SITE_INFO.username}`,
-      images: SITE_INFO.images.og.url,
-    },
-    icons: {
-      icon: [
-        {
-          url: SITE_INFO.favicons.ico,
-          sizes: "32x32",
-        },
-        {
-          url: SITE_INFO.favicons.light,
-          sizes: "any",
-          type: "image/svg+xml",
-          media: "(prefers-color-scheme: light)",
-        },
-        {
-          url: SITE_INFO.favicons.dark,
-          sizes: "any",
-          type: "image/svg+xml",
-          media: "(prefers-color-scheme: dark)",
-        },
-      ],
-      apple: {
-        url: SITE_INFO.favicons.apple,
-        type: "image/png",
-        sizes: "180x180",
-      },
     },
   };
 }

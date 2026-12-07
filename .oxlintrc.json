@@ -15,7 +15,14 @@
       "files": ["src/components/ui/**"],
       "rules": {
         "jsx-a11y/prefer-tag-over-role": "off",
-        "jsx-a11y/role-supports-aria-props": "off"
+        "jsx-a11y/role-supports-aria-props": "off",
+        "react/set-state-in-effect": "off"
+      }
+    },
+    {
+      "files": ["src/components/og/**"],
+      "rules": {
+        "nextjs/no-img-element": "off"
       }
     }
   ]
